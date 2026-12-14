@@ -50,7 +50,7 @@ videoFiles.forEach((file, index) => {
   card.className = "video-card";
 
   const video = document.createElement("video");
-  video.src = "videos/" + file;
+  video.src = file;
   video.controls = true;
   video.preload = "metadata";
   video.playsInline = true;
